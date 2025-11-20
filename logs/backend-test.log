@@ -1,0 +1,26 @@
+2025-11-20 04:18:01,233 - __main__ - INFO - ============================================================
+2025-11-20 04:18:01,233 - __main__ - INFO - Starting ForgeLogs Backend
+2025-11-20 04:18:01,233 - __main__ - INFO - ============================================================
+2025-11-20 04:18:01,233 - __main__ - INFO - Python version: 3.11.2 (main, Apr 28 2025, 14:11:48) [GCC 12.2.0]
+2025-11-20 04:18:01,234 - __main__ - INFO - Platform: Linux-6.1.0-40-amd64-x86_64-with-glibc2.36
+2025-11-20 04:18:01,234 - __main__ - INFO - Working directory: /home/gabriel/softhill/forgelogs
+2025-11-20 04:18:01,235 - __main__ - INFO - Initializing database...
+2025-11-20 04:18:01,241 - __main__ - INFO - Database initialized successfully
+2025-11-20 04:18:01,255 - __main__ - INFO - Starting Uvicorn server on port 8002
+2025-11-20 04:18:01,255 - __main__ - INFO - ============================================================
+INFO:     Started server process [259696]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8002 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49814 - "GET /api/health HTTP/1.1" 200 OK
+2025-11-20 04:18:14,013 - backend.api.app - WARNING - HTTP 404: Not Found - http://localhost:8002/
+INFO:     127.0.0.1:60550 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60564 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60576 - "POST /api/logs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:60584 - "GET /api/logs/e134cf5a-2487-4e08-b922-adf48eb48bf6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60588 - "GET /api/logs?limit=5 HTTP/1.1" 200 OK
+sys:1: SAWarning: SELECT statement has a cartesian product between FROM element(s) "anon_1" and FROM element "log_entries".  Apply join condition(s) between each element to resolve.
+INFO:     127.0.0.1:48662 - "GET /api/logs?limit=1 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for connections to close. (CTRL+C to force quit)
+INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
